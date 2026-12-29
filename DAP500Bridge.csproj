@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>MagentaBridge-DAP500</AssemblyName>
+    <RootNamespace>Dap500Bridge</RootNamespace>
+    <AssemblyTitle>Magenta Bridge for WingFlex DAP500</AssemblyTitle>
+    <Product>Magenta Bridge for WingFlex DAP500</Product>
+    <Company>Magenta Debrief</Company>
+    <Version>0.1.0</Version>
+    <FileVersion>0.1.0.0</FileVersion>
+    <Description>Silent background HID-to-SimConnect universal bridge with live LED &amp; backlight sync for the WingFlex DAP 500 in Microsoft Flight Simulator</Description>
+    <ApplicationIcon>assets\magenta-bridge.ico</ApplicationIcon>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Modules\MagentaBridgeModule.wasm"
+                      LogicalName="Dap500Bridge.Modules.MagentaBridgeModule.wasm" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="profiles\*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

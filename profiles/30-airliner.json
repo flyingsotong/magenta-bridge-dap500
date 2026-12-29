@@ -1,0 +1,31 @@
+{
+  "id": "airliner-bizjet",
+  "name": "Airliners & Business Jets",
+  "description": "Maps TRK to Localizer Hold and inherits universal AP, smart pitch wheel, HDG sync, and 100/1000 ft ALT step.",
+  "extends": "universal",
+  "priority": 15,
+  "match": [
+    "A319",
+    "A320",
+    "A321",
+    "A330",
+    "A350",
+    "B737",
+    "737",
+    "747",
+    "777",
+    "787",
+    "CJ4",
+    "Longitude",
+    "TBM",
+    "Vision Jet",
+    "SF50",
+    "PC-12",
+    "PC12",
+    "PC-24",
+    "PC24"
+  ],
+  "bindings": {
+    "TRK": "K:AP_LOC_HOLD"
+  }
+}

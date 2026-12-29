@@ -1,0 +1,29 @@
+{
+  "id": "g1000-gfc500",
+  "name": "G1000 NXi / GFC 500",
+  "description": "G1000 NXi & GFC 500 aircraft. Uses native G1000 VNAV gauge event with K-event fallback.",
+  "extends": "universal",
+  "priority": 20,
+  "match": [
+    "G1000",
+    "AS1000",
+    "DA40",
+    "DA42",
+    "DA62",
+    "Bonanza",
+    "G36",
+    "Baron",
+    "G58",
+    "C208",
+    "Caravan",
+    "Kodiak",
+    "SR22"
+  ],
+  "exclude": [
+    "Classic",
+    "Analog"
+  ],
+  "bindings": {
+    "VNAV": "H:AS1000_VNAV_TOGGLE|K:GPS_VNAV_BUTTON"
+  }
+}

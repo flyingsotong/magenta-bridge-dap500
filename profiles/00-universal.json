@@ -1,0 +1,35 @@
+{
+  "id": "universal",
+  "name": "Universal Default",
+  "description": "Base profile inherited by all aircraft. Maps all 12 GFC 500 autopilot modes, smart pitch wheel (VS / IAS-FLC / Pitch), HDG sync, and 100/1000 ft ALT step toggle via standard SimConnect events.",
+  "priority": 0,
+  "match": [],
+  "bindings": {
+    "AP": "K:AP_MASTER",
+    "FD": "K:TOGGLE_FLIGHT_DIRECTOR:1",
+    "HDG": "K:AP_PANEL_HEADING_HOLD",
+    "TRK": "K:AP_BC_HOLD",
+    "NAV": "K:AP_NAV1_HOLD",
+    "APR": "K:AP_APR_HOLD",
+    "ALT": "K:AP_PANEL_ALTITUDE_HOLD",
+    "VS": "K:AP_PANEL_VS_HOLD",
+    "VNAV": "K:GPS_VNAV_BUTTON",
+    "IAS": "K:FLIGHT_LEVEL_CHANGE",
+    "YD": "K:YAW_DAMPER_TOGGLE",
+    "LVL": "K:AP_WING_LEVELER",
+
+    "HDG_DEC": "K:HEADING_BUG_DEC",
+    "HDG_INC": "K:HEADING_BUG_INC",
+    "HDG_PUSH": "INTERNAL:SYNC_HDG",
+
+    "ALT_DEC": "K:AP_ALT_VAR_DEC:{ALT_STEP}",
+    "ALT_INC": "K:AP_ALT_VAR_INC:{ALT_STEP}",
+    "ALT_PUSH": "INTERNAL:TOGGLE_ALT_STEP",
+
+    "NOSE_UP": "INTERNAL:SMART_NOSE_UP",
+    "NOSE_DOWN": "INTERNAL:SMART_NOSE_DOWN"
+  },
+  "longPress": {
+    "ALT_PUSH": "INTERNAL:SYNC_ALT"
+  }
+}

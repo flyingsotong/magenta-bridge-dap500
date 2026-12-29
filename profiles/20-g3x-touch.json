@@ -1,0 +1,20 @@
+{
+  "id": "g3x-touch",
+  "name": "G3X Touch (VL-3 / Virus / Vixxen)",
+  "description": "G3X Touch light-sport & bush aircraft (VL-3, Vixxen, Virus, XCub, NXCub, Shock Ultra).",
+  "extends": "universal",
+  "priority": 25,
+  "match": [
+    "VL3",
+    "VL-3",
+    "Vixxen",
+    "A-32",
+    "Virus",
+    "SW121",
+    "XCub",
+    "NXCub",
+    "Shock Ultra",
+    "G3X"
+  ],
+  "bindings": {}
+}
