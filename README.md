@@ -1,3 +1,5 @@
+![Magenta Bridge for WingFlex DAP500](docs/hero-og.png)
+
 # Magenta Bridge for WingFlex DAP500
 
 A tiny, silent Windows system-tray bridge that unlocks the **WingFlex DAP 500** (`VID 0xC687`, `PID 0xB216`) as a universal autopilot panel across *any* aircraft in **Microsoft Flight Simulator 2024** (and MSFS 2020) — complete with live 12-LED mode annunciator sync and rock-solid backlighting.
@@ -21,6 +23,8 @@ No WingFlexApp3 / Wings-Bridge required. No MobiFlight required. No main window 
 - **Direct Shared USB HID** — reads all 20 inputs (12 AP keys, HDG/ALT encoders + push switches, and pitch wheel) over shared HID (`FILE_SHARE_READ | FILE_SHARE_WRITE`).
 - **Automatic Aircraft Detection & Hot-Reloadable JSON Profiles** — polls `TITLE` and `ATC MODEL` over SimConnect, switches profiles automatically, and reloads edits to `profiles/*.json` immediately while you fly.
 - **Shared 15 KB WASM Gauge Module** — embeds the exact same `MagentaBridgeModule.wasm` (`magenta.bridge` CommBus channel) used by **Magenta Bridge for Octavi IFR-1** and **Magenta Bridge for MOZA MGX1000** with zero conflict. Full C++ source is in [`wasm/MagentaBridgeModule.cpp`](wasm/MagentaBridgeModule.cpp).
+
+![Magenta Bridge for WingFlex DAP500 System Tray and HUD Pill](docs/tray-preview.png)
 
 ---
 
